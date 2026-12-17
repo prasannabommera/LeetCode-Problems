@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0141-linked-list-cycle) |
+| [0560-subarray-sum-equals-k](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
 ## Linked List
 |  |
 | ------- |
@@ -27,4 +28,12 @@
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0206-reverse-linked-list) |
+## Array
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
