@@ -17,6 +17,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
@@ -31,6 +32,7 @@
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0560-subarray-sum-equals-k](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
 ## Prefix Sum
 |  |
@@ -56,4 +58,16 @@
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/prasannabommera/LeetCode-Problems/tree/master/1025-divisor-game) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
