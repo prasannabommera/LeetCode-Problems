@@ -36,4 +36,24 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
+## Math
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/prasannabommera/LeetCode-Problems/tree/master/1025-divisor-game) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/prasannabommera/LeetCode-Problems/tree/master/1025-divisor-game) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/prasannabommera/LeetCode-Problems/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/prasannabommera/LeetCode-Problems/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/prasannabommera/LeetCode-Problems/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
