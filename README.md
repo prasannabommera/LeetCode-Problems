@@ -33,6 +33,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0560-subarray-sum-equals-k](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
 ## Prefix Sum
@@ -63,10 +64,12 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0075-sort-colors) |
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
