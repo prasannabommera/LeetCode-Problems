@@ -11,6 +11,7 @@
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0141-linked-list-cycle) |
+| [0206-reverse-linked-list](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0206-reverse-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -23,4 +24,5 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0021-merge-two-sorted-lists) |
+| [0206-reverse-linked-list](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
