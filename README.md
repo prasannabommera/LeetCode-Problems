@@ -32,6 +32,7 @@
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0560-subarray-sum-equals-k](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
 ## Prefix Sum
@@ -45,6 +46,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0053-maximum-subarray) |
 | [1025-divisor-game](https://github.com/prasannabommera/LeetCode-Problems/tree/master/1025-divisor-game) |
 ## Brainteaser
 |  |
@@ -70,4 +72,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0075-sort-colors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/prasannabommera/LeetCode-Problems/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
